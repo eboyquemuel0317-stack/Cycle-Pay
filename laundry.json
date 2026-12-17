@@ -1,0 +1,898 @@
+{
+  "accounts": [
+    {
+      "id": 1,
+      "display_name": "Administrator",
+      "contact_number": "09000000000",
+      "credential": "admin123",
+      "role": "admin",
+      "balance": 5000.0,
+      "created_at": "2026-12-15T21:13:14.105562"
+    },
+    {
+      "id": 2,
+      "display_name": "edrian",
+      "contact_number": "09070615748",
+      "credential": "123456",
+      "role": "client",
+      "balance": 0.0,
+      "created_at": "2026-12-15T21:18:09.434162"
+    },
+    {
+      "id": 4,
+      "display_name": "Baby Ira Cagomoc",
+      "contact_number": "09157557574",
+      "credential": "123456789",
+      "role": "client",
+      "balance": 0.0,
+      "created_at": "2026-12-17T20:20:01.812307"
+    }
+  ],
+  "equipment": [
+    {
+      "id": 1,
+      "station_number": 1,
+      "state": "running",
+      "load_kg": 5.0,
+      "minutes_remaining": 40,
+      "active_instrument_code": "LOP-010017",
+      "temperature_celsius": 60,
+      "rotation_rpm": 780,
+      "is_sealed": true,
+      "is_door_closed": true,
+      "capacity_kg": 12.0,
+      "firmware_label": "v1.0.0",
+      "cycle_key": "standard"
+    },
+    {
+      "id": 2,
+      "station_number": 2,
+      "state": "available",
+      "load_kg": 0.0,
+      "minutes_remaining": 0,
+      "active_instrument_code": null,
+      "temperature_celsius": null,
+      "rotation_rpm": null,
+      "is_sealed": false,
+      "is_door_closed": false,
+      "capacity_kg": 12.0,
+      "firmware_label": "v1.0.0",
+      "cycle_key": "standard"
+    },
+    {
+      "id": 3,
+      "station_number": 3,
+      "state": "available",
+      "load_kg": 0.0,
+      "minutes_remaining": 0,
+      "active_instrument_code": null,
+      "temperature_celsius": null,
+      "rotation_rpm": null,
+      "is_sealed": false,
+      "is_door_closed": false,
+      "capacity_kg": 12.0,
+      "firmware_label": "v1.0.0",
+      "cycle_key": "standard"
+    },
+    {
+      "id": 4,
+      "station_number": 4,
+      "state": "available",
+      "load_kg": 0.0,
+      "minutes_remaining": 0,
+      "active_instrument_code": null,
+      "temperature_celsius": null,
+      "rotation_rpm": null,
+      "is_sealed": false,
+      "is_door_closed": false,
+      "capacity_kg": 12.0,
+      "firmware_label": "v1.0.0",
+      "cycle_key": "standard"
+    }
+  ],
+  "instruments": [
+    {
+      "id": 1,
+      "code": "LOP-010001",
+      "value": 270.0,
+      "measured_kg": 4.5,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 2,
+      "code": "LOP-010002",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 3,
+      "code": "LOP-010003",
+      "value": 420.0,
+      "measured_kg": 7.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 4,
+      "code": "LOP-010004",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 5,
+      "code": "LOP-010005",
+      "value": 240.0,
+      "measured_kg": 4.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 6,
+      "code": "LOP-010006",
+      "value": 240.0,
+      "measured_kg": 4.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 7,
+      "code": "LOP-010007",
+      "value": 180.0,
+      "measured_kg": 3.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 8,
+      "code": "LOP-010008",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 9,
+      "code": "LOP-010009",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 10,
+      "code": "LOP-010010",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 2
+    },
+    {
+      "id": 11,
+      "code": "LOP-010011",
+      "value": 270.0,
+      "measured_kg": 4.5,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 3
+    },
+    {
+      "id": 12,
+      "code": "LOP-010012",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 3
+    },
+    {
+      "id": 13,
+      "code": "LOP-010013",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 3
+    },
+    {
+      "id": 14,
+      "code": "LOP-010014",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 3
+    },
+    {
+      "id": 15,
+      "code": "LOP-010015",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 3
+    },
+    {
+      "id": 16,
+      "code": "LOP-010016",
+      "value": 270.0,
+      "measured_kg": 4.5,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 3
+    },
+    {
+      "id": 17,
+      "code": "LOP-010017",
+      "value": 300.0,
+      "measured_kg": 5.0,
+      "station_number": 1,
+      "cycle_key": "standard",
+      "is_consumed": false,
+      "account_id": 3
+    }
+  ],
+  "journal": [
+    {
+      "id": 1,
+      "occurred_at": "2026-12-15T21:18:48.920433",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 4.50 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 2,
+      "occurred_at": "2026-12-15T21:18:48.920491",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 270.00 [CP-2-S1-1797340708]. Instrument LOP-010001",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 3,
+      "occurred_at": "2026-12-15T21:18:48.920506",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010001 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 4,
+      "occurred_at": "2026-12-15T21:20:47.328064",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 5,
+      "occurred_at": "2026-12-15T21:20:47.328075",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-2-S1-1797340831]. Instrument LOP-010002",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 6,
+      "occurred_at": "2026-12-15T21:20:47.328080",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010002 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 7,
+      "occurred_at": "2026-12-15T21:24:09.004631",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 7.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 8,
+      "occurred_at": "2026-12-15T21:24:09.004641",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 420.00 [CP-2-S1-1797341031]. Instrument LOP-010003",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 9,
+      "occurred_at": "2026-12-15T21:24:09.004646",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010003 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 10,
+      "occurred_at": "2026-12-15T21:53:33.564441",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 11,
+      "occurred_at": "2026-12-15T21:53:33.564734",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-2-S1-1797342795]. Instrument LOP-010004",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 12,
+      "occurred_at": "2026-12-15T21:53:33.564759",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010004 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 13,
+      "occurred_at": "2026-12-15T22:03:23.613909",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 4.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 14,
+      "occurred_at": "2026-12-15T22:03:23.614764",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 240.00 [CP-2-S1-1797343379]. Instrument LOP-010005",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 15,
+      "occurred_at": "2026-12-15T22:03:23.614794",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010005 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 16,
+      "occurred_at": "2026-12-15T22:04:59.840554",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 4.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 17,
+      "occurred_at": "2026-12-15T22:04:59.840575",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 240.00 [CP-2-S1-1797343483]. Instrument LOP-010006",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 18,
+      "occurred_at": "2026-12-15T22:04:59.840589",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010006 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 19,
+      "occurred_at": "2026-12-15T22:10:57.827493",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 3.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 20,
+      "occurred_at": "2026-12-15T22:10:57.827506",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 180.00 [CP-2-S1-1797343839]. Instrument LOP-010007",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 21,
+      "occurred_at": "2026-12-15T22:10:57.827513",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010007 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 22,
+      "occurred_at": "2026-12-15T22:20:07.159082",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 23,
+      "occurred_at": "2026-12-15T22:20:07.159299",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-2-S1-1797344388]. Instrument LOP-010008",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 24,
+      "occurred_at": "2026-12-15T22:20:07.159317",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010008 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 25,
+      "occurred_at": "2026-12-15T22:22:18.176913",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 26,
+      "occurred_at": "2026-12-15T22:22:18.176923",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-2-S1-1797344520]. Instrument LOP-010009",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 27,
+      "occurred_at": "2026-12-15T22:22:18.176928",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010009 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 28,
+      "occurred_at": "2026-12-15T22:27:12.315553",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 29,
+      "occurred_at": "2026-12-15T22:27:12.315606",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-2-S1-1797344811]. Instrument LOP-010010",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 30,
+      "occurred_at": "2026-12-15T22:27:12.315613",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010010 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 31,
+      "occurred_at": "2026-12-17T02:52:38.942721",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 4.50 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 32,
+      "occurred_at": "2026-12-17T02:52:38.942745",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 270.00 [CP-3-S1-1797447136]. Instrument LOP-010011",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 33,
+      "occurred_at": "2026-12-17T02:52:38.942797",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010011 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 34,
+      "occurred_at": "2026-12-17T02:54:24.051067",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 35,
+      "occurred_at": "2026-12-17T02:54:24.051090",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-3-S1-1797447246]. Instrument LOP-010012",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 36,
+      "occurred_at": "2026-12-17T02:54:24.051106",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010012 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 37,
+      "occurred_at": "2026-12-17T03:06:31.020780",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 38,
+      "occurred_at": "2026-12-17T03:06:31.021895",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-3-S1-1797447967]. Instrument LOP-010013",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 39,
+      "occurred_at": "2026-12-17T03:06:31.021915",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010013 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 40,
+      "occurred_at": "2026-12-17T03:08:34.954306",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 41,
+      "occurred_at": "2026-12-17T03:08:34.954343",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-3-S1-1797448090]. Instrument LOP-010014",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 42,
+      "occurred_at": "2026-12-17T03:08:34.954368",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010014 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 43,
+      "occurred_at": "2026-12-17T03:12:09.793061",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 44,
+      "occurred_at": "2026-12-17T03:12:09.793072",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-3-S1-1797448313]. Instrument LOP-010015",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 45,
+      "occurred_at": "2026-12-17T03:12:09.793077",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010015 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 46,
+      "occurred_at": "2026-12-17T04:05:42.433974",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 4.50 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 47,
+      "occurred_at": "2026-12-17T04:05:42.434051",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 270.00 [CP-3-S1-1797451525]. Instrument LOP-010016",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 48,
+      "occurred_at": "2026-12-17T04:05:42.434062",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010016 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 49,
+      "occurred_at": "2026-12-17T04:23:48.042282",
+      "category": "measurement",
+      "station_label": "Bay #01",
+      "description": "Load measured at 5.00 kg",
+      "actor_label": "Weight Sensor",
+      "outcome": "completed"
+    },
+    {
+      "id": 50,
+      "occurred_at": "2026-12-17T04:23:48.042294",
+      "category": "settlement",
+      "station_label": "Bay #01",
+      "description": "Xendit (GCASH) 300.00 [CP-3-S1-1797452607]. Instrument LOP-010017",
+      "actor_label": "edrian",
+      "outcome": "completed"
+    },
+    {
+      "id": 51,
+      "occurred_at": "2026-12-17T04:23:48.042301",
+      "category": "access",
+      "station_label": "Bay #01",
+      "description": "Instrument LOP-010017 consumed. Cycle Deep Clean & Sanitize started",
+      "actor_label": "edrian",
+      "outcome": "confirmed"
+    }
+  ],
+  "sessions": [
+    {
+      "id": 1,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 4.5,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 270.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T21:18:48.920388"
+    },
+    {
+      "id": 2,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T21:20:47.328041"
+    },
+    {
+      "id": 3,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 7.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 420.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T21:24:09.004609"
+    },
+    {
+      "id": 4,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T21:53:33.563337"
+    },
+    {
+      "id": 5,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 4.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 240.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T22:03:23.613885"
+    },
+    {
+      "id": 6,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 4.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 240.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T22:04:59.840524"
+    },
+    {
+      "id": 7,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 3.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 180.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T22:10:57.827467"
+    },
+    {
+      "id": 8,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T22:20:07.157580"
+    },
+    {
+      "id": 9,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T22:22:18.176893"
+    },
+    {
+      "id": 10,
+      "account_id": 2,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-15T22:27:12.315505"
+    },
+    {
+      "id": 11,
+      "account_id": 3,
+      "station_number": 1,
+      "load_kg": 4.5,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 270.0,
+      "method": "gcash",
+      "started_at": "2026-12-17T02:52:38.942668"
+    },
+    {
+      "id": 12,
+      "account_id": 3,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-17T02:54:24.051030"
+    },
+    {
+      "id": 13,
+      "account_id": 3,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-17T03:06:31.018151"
+    },
+    {
+      "id": 14,
+      "account_id": 3,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-17T03:08:34.954259"
+    },
+    {
+      "id": 15,
+      "account_id": 3,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-17T03:12:09.793042"
+    },
+    {
+      "id": 16,
+      "account_id": 3,
+      "station_number": 1,
+      "load_kg": 4.5,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 270.0,
+      "method": "gcash",
+      "started_at": "2026-12-17T04:05:42.433836"
+    },
+    {
+      "id": 17,
+      "account_id": 3,
+      "station_number": 1,
+      "load_kg": 5.0,
+      "cycle_label": "Deep Clean & Sanitize",
+      "amount_paid": 300.0,
+      "method": "gcash",
+      "started_at": "2026-12-17T04:23:48.042233"
+    }
+  ]
+}
